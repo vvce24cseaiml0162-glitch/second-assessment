@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE_NAME = "YOUR_ACTUAL_USERNAME/second-assessment"
+        IMAGE_NAME = "pruthvikv/second-assessment"
     }
     stages {
         stage('Git Checkout') {
